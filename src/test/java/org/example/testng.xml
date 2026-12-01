@@ -1,0 +1,17 @@
+
+<suite name="Maven Project Fall 2026" verbose="1">
+
+    <test name="YouTube Automated Test Suite">
+        <classes>
+            <class name="org.example.C1"/>
+            <class name="org.example.C2"/>
+            <class name="org.example.C3"/>
+            <class name="org.example.C4"/>
+            <class name="org.example.C5"/>
+            <class name="org.example.C6"/>
+            <class name="org.example.C7"/>
+            <class name="org.example.C8"/>
+        </classes>
+    </test>
+
+</suite>
